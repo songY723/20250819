@@ -19,4 +19,22 @@ public class MemberDaoImpl implements MemberDAO {
 		return sql.selectList("member.list");
 	}
 
+	@Override
+	public void add(Member item) {
+		sql.insert("member.add", item);
+		
+	}
+
+	@Override
+	public void update(Member item) {
+		sql.update("member.update", item);
+		
+	}
+
+	@Override
+	public void delete(String id) {
+		sql.delete("member.delete", id);
+		
+	}
+
 }

@@ -15,8 +15,25 @@ public class MemberServiceImpl implements MeberService {
 	
 	@Override
 	public List<Member> list() {
-		
 		return dao.list();
+	}
+
+	@Override
+	public void add(Member item) {
+		dao.add(item);
+		
+	}
+
+	@Override
+	public void update(Member item) {
+		dao.update(item);
+		
+	}
+
+	@Override
+	public void delete(String id) {
+		dao.delete(id);
+		
 	}
 
 }

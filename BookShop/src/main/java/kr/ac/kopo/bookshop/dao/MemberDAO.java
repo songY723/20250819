@@ -8,4 +8,10 @@ public interface MemberDAO {
 
 	List<Member> list();
 
+	void add(Member item);
+
+	void update(Member item);
+
+	void delete(String id);
+
 }

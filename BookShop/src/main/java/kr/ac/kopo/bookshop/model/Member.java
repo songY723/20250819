@@ -4,7 +4,7 @@ public class Member {
 	private String id;
 	private String password;
 	private String name;
-	private String tel;
+	private String tell;
 	public String getId() {
 		return id;
 	}
@@ -23,11 +23,11 @@ public class Member {
 	public void setName(String name) {
 		this.name = name;
 	}
-	public String getTel() {
-		return tel;
+	public String getTell() {
+		return tell;
 	}
-	public void setTel(String tel) {
-		this.tel = tel;
+	public void setTell(String tell) {
+		this.tell = tell;
 	}
 	
 	

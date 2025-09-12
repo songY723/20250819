@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+	<div>
+		<div>
+			<h3>도서묵록</h3>
+		</div>
+		
+		<div>
+		<table border="1">
+			<thead>
+				<tr>
+					<th>도서번호</th>
+					<th>도서명</th>
+					<th>출판사</th>
+					<th>가격</th>
+					<th>출판일</th>
+					<th>관리</th>
+				</tr>
+			</thead>
+			<tbody>
+				<tr th:if="${list.size()< 1}">
+					<td colspan="5">검색된 도서가 없습니다.</td>
+				</tr>	
+				
+					<tr th:each="item : ${list}">
+						<td th:text="${item.id}">-</td>
+						<td th:text="${item.password}"></td>
+						<td th:text="${item.name}"></td>
+						<td th:text="${item.tell}"></td>
+						<td>
+							<a th:href="@{|update/${item.id}|}">변경</a>
+							<a th:href="@{|delete/${item.id}|}">삭제</a>
+						</td>
+						
+					</tr>
+			</tbody>
+			<tfoot>
+			</tfoot>
+		</table>
+		</div>
+	</div>
+</body>
+</html>
